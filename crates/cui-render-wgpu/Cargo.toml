@@ -1,0 +1,19 @@
+[package]
+name = "cui-render-wgpu"
+version = "1.42.1"
+edition = "2021"
+rust-version = "1.78"
+license = "Apache-2.0"
+description = "GPU renderer backend for the Colibry User Interface"
+
+[features]
+default = []
+font-rasterizer = ["cui-core/font-rasterizer"]
+
+[dependencies]
+cui-core = { path = "../cui-core" }
+wgpu = "0.19.4"
+bytemuck = { version = "1.16", features = ["derive"] }
+
+[dev-dependencies]
+pollster = "0.3"

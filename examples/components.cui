@@ -1,0 +1,18 @@
+<Module version="1">
+  <Component name="PrimaryAction">
+    <Property name="label" type="text" default="Continue" />
+    <Property name="enabled" type="boolean" default="true" />
+    <Row gap="8" align="center">
+      <Button enabled="{{enabled}}">{{label}}</Button>
+      <Slot name="icon" />
+    </Row>
+  </Component>
+
+  <View>
+    <Use component="PrimaryAction" label="Save" enabled="true">
+      <Fill slot="icon">
+        <IconButton icon="check" label="Confirm" />
+      </Fill>
+    </Use>
+  </View>
+</Module>

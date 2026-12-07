@@ -1,0 +1,14 @@
+/* Compound selectors are conjunctive: every term must match. */
+Button.primary {
+    radius: 10;
+}
+
+Button.primary.compact[variant="danger"][role] {
+    background: #B83245;
+    foreground: #FFFFFF;
+    radius: 6;
+}
+
+Button.primary.compact[variant="danger"][role]:disabled {
+    opacity: 0.45;
+}

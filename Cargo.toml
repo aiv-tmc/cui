@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = [".", "crates/cui-core", "crates/cui-render-wgpu"]
+
+[package]
+name = "cui"
+version = "1.42.1"
+edition = "2021"
+rust-version = "1.78"
+license = "Apache-2.0"
+description = "Colibry User Interface - stable modular UI SDK"
+repository = "https://github.com/aiv-tmc/cui"
+readme = "README.md"
+keywords = ["ui", "colibry", "gui", "toolkit"]
+categories = ["gui"]
+
+[lib]
+name = "cui"
+path = "src/lib.rs"
+
+[features]
+default = ["software-renderer"]
+font-rasterizer = ["cui-core/font-rasterizer"]
+software-renderer = ["cui-core/software-renderer"]
+
+[dependencies]
+cui-core = { path = "crates/cui-core" }
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3

@@ -1,0 +1,9 @@
+<!-- CUI markup: structure and visual properties only; application state stays in Rust. -->
+<Column key="page" gap="14" padding="24" background="#171B24" radius="18">
+  <Text size="28" color="#F4F6FC">Counter</Text>
+  <Text key="count" size="16" color="#AEB8CC">The application supplies the current value.</Text>
+  <Row gap="10" align="center">
+    <Button key="increment" on-click="counter.increment" background="#5478E8" radius="10">Increment</Button>
+    <Button key="reset" on-click="counter.reset" background="#30394A" radius="10">Reset</Button>
+  </Row>
+</Column>

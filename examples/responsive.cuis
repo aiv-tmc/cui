@@ -1,0 +1,17 @@
+/* Responsive theme example. Dimensions are logical pixels. */
+:tokens {
+  --surface: #20242D;
+  --accent: #7697FF;
+}
+
+Container { background: var(--surface); padding: 16; gap: 12; }
+Button { background: var(--accent); radius: 8; padding: 8 12; }
+
+@media (max-width: 600px) and (device: phone) {
+  Container { padding: 10; gap: 8; }
+  Button { radius: 14; padding: 12; }
+}
+
+@media (min-width: 1000px) and (device: desktop) {
+  Container { padding: 24; gap: 16; }
+}

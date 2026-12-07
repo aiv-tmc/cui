@@ -1,0 +1,9 @@
+:tokens {
+  --surface: #20242D;
+  --accent: #7697FF;
+}
+
+Container { background: var(--surface); radius: 12; }
+Button { background: var(--accent); foreground: #FFFFFF; radius: 8; }
+Button:hover { opacity: 0.86; }
+Button:disabled { opacity: 0.45; }

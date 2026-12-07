@@ -1,0 +1,10 @@
+<Module>
+  <Import src="controls.cui" as="controls" />
+
+  <View>
+    <Column gap="12">
+      <Text>Account</Text>
+      <Use component="controls::PrimaryButton" label="Continue" />
+    </Column>
+  </View>
+</Module>

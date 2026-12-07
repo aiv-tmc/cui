@@ -1,0 +1,20 @@
+[package]
+name = "cui-core"
+version = "1.42.1"
+edition = "2021"
+rust-version = "1.78"
+license = "Apache-2.0"
+description = "Backend-neutral CUI model, layout, input, text geometry and semantics"
+
+[lib]
+name = "cui_core"
+path = "src/lib.rs"
+
+[features]
+default = []
+font-rasterizer = ["dep:fontdue"]
+software-renderer = ["font-rasterizer", "dep:image"]
+
+[dependencies]
+fontdue = { version = "0.9", optional = true }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "tiff", "ico"], optional = true }

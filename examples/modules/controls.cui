@@ -1,0 +1,11 @@
+<Module>
+  <Component name="PrimaryButton" export="true">
+    <Property name="label" type="text" />
+    <Button>{{label}}</Button>
+  </Component>
+
+  <Component name="ButtonFrame">
+    <Property name="label" type="text" />
+    <Border><Use component="PrimaryButton" label="{{label}}" /></Border>
+  </Component>
+</Module>
