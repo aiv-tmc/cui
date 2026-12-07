@@ -256,7 +256,7 @@ fn substitute_tree(element: &mut Element, values: &BTreeMap<String, PropertyValu
     Ok(())
 }
 
-fn element_at_path(root: &Element, path: &[usize]) -> Option<&Element> {
+fn element_at_path<'a>(root: &'a Element, path: &[usize]) -> Option<&'a Element> {
     let mut current = root;
     for index in path { current = current.children.get(*index)?; }
     Some(current)

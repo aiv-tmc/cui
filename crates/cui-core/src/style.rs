@@ -272,6 +272,7 @@ fn matches(s: &Selector, e: &Element, state: ElementState, metadata: Option<&Sty
         Widget::TextField { .. } => SelectorKind::TextField, Widget::Progress { .. } => SelectorKind::Progress,
         Widget::Divider => SelectorKind::Divider, Widget::Image { .. } => SelectorKind::Image,
         Widget::Video { .. } => SelectorKind::Video, Widget::Spacer => SelectorKind::Spacer,
+        Widget::Selection { .. } => SelectorKind::Any,
     };
     let disabled = match &e.widget { Widget::Button { enabled, .. } | Widget::IconButton { enabled, .. } => !enabled, Widget::TextField { editable, .. } => !editable, _ => e.semantics.disabled };
     let class_matches = s.classes.iter().all(|class| metadata.map_or(false, |m| m.classes.iter().any(|item| item == class)));

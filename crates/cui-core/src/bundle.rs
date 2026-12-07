@@ -54,7 +54,7 @@ impl LoadedDocument {
 
     /// Resolves a document error to its original source file and coordinates.
     /// The parser's byte offset is preserved; line and column are one-based.
-    pub fn diagnostic<'a>(&'a self, path: &str, error: &'a DocumentError) -> SourceDiagnostic<'a> {
+    pub fn diagnostic<'a>(&'a self, path: &'a str, error: &'a DocumentError) -> SourceDiagnostic<'a> {
         SourceDiagnostic { path, error }
     }
 }

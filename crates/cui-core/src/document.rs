@@ -82,7 +82,7 @@ impl UiDocument {
             for child in &source.children {
                 match &child.kind {
                     crate::syntax::NodeKind::Text(value) => text.push_str(value),
-                    crate::syntax::NodeKind::Element(_) => children.push(lower(child, parser, depth + 1)?),
+                    crate::syntax::NodeKind::Element(_) => children.push(lower(child, parser, source_map, depth + 1)?),
                 }
             }
             let tag = ParsedTag { name: source.name.clone(), attrs, self_closing: source.children.is_empty() };

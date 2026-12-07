@@ -31,6 +31,15 @@ release (`1.42.1`).
 - rustdoc coverage for all previously undocumented public items in
   `cui-core` and the software renderer.
 
+## Fixed (follow-up)
+
+- `component.rs`: added the elided lifetime on `element_at_path`.
+- `document.rs`: recursive `lower` calls now pass the source map through.
+- `bundle.rs`: `diagnostic` ties the returned `SourceDiagnostic` lifetime to
+  `path` as well as `self`/`error`.
+- `style.rs`: `Widget::Selection` participates in style matching via the
+  universal `Any` selector kind.
+
 ## Unchanged
 
 - Public API of `cui-core` and the facade — no breaking renames in this
